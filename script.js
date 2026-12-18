@@ -1,0 +1,1 @@
+console.log("Digital Creator Awards is ready!");
